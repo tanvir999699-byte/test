@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yeaxthy Automation Dashboard</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            width: 400px;
+        }
+        h2 { color: #1877f2; text-align: center; }
+        .input-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; }
+        input, textarea, select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #1877f2;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+        }
+        button:hover { background-color: #166fe5; }
+        #status {
+            margin-top: 15px;
+            text-align: center;
+            color: green;
+            font-weight: bold;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Yeaxthy Automator</h2>
+    
+    <div class="input-group">
+        <label>Platform</label>
+        <select id="platform">
+            <option value="facebook">Facebook</option>
+            <option value="tiktok">TikTok</option>
+            <option value="instagram">Instagram</option>
+        </select>
+    </div>
+
+    <div class="input-group">
+        <label>Post Content</label>
+        <textarea id="content" rows="4" placeholder="What's on your mind?"></textarea>
+    </div>
+
+    <div class="input-group">
+        <label>Schedule Time</label>
+        <input type="datetime-local" id="time">
+    </div>
+
+    <button onclick="startAutomation()">Run Automation</button>
+
+    <div id="status">🚀 Automation Script Started!</div>
+</div>
+
+<script>
+    function startAutomation() {
+        const status = document.getElementById('status');
+        status.style.display = 'block';
+        
+        // এটি মূলত আপনার পাইথন বা প্লে-রাইট স্ক্রিপ্টকে ট্রিগার করার জন্য লজিক হিসেবে কাজ করবে
+        console.log("Platform:", document.getElementById('platform').value);
+        console.log("Content:", document.getElementById('content').value);
+        
+        setTimeout(() => {
+            alert("Automation logic sent to Chromium!");
+        }, 500);
+    }
+</script>
+
+</body>
+</html>
